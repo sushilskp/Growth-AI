@@ -1,0 +1,8 @@
+{
+  "name": "G.Take Premium Dashboard",
+  "description": "A high-end, dark-themed business management dashboard featuring AI-driven startup insights, task tracking, and real-time business news with a sleek glassmorphic UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
